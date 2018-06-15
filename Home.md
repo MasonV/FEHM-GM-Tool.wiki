@@ -17,7 +17,7 @@ This update will bring be finally ditching the tonnes of useless information in 
 ### Version 1.0.8.0 - 🌷 The Beutiful Update 🌷   
 This update will be focusing largely on the form alterations to make the interface more appealing. At this point people could use theprogram with few issues if all they're looking for is to view the information without downloading the game.
 
-### Version 1.0.0.9 - 📂 The Organizer Update 📂  :op
+### Version 1.0.0.9 - 📂 The Organizer Update 📂  
 This will be a bunch of small fixes as well as anorganizational update to plan the future updates regarding weight implimentations.
 
 ## Update Milestones
