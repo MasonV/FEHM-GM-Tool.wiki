@@ -8,7 +8,7 @@ The current version is 1.0.0.5 although it should be more like 1.0.5.0 as none o
 
 ## Currently Planned Updates
 
-### Version 1.0.6.0 - 💻 HTML Refactor Update 💻 June 30
+### Version 1.0.6.0 - 💻 HTML Refactor Update 💻
 This update should slim the HTML import code a lot. It won't be just a refactor though, as the output will be redesigned to have the same structure as the file import, so default values will be used. 
 
 ### Version 1.0.7.0 - 🔎 The Useful Information Update 🔍  
